@@ -1,0 +1,36 @@
+[
+  {"question": "Who first used the word geography?", "chapter": 1, "pages": [2]},
+  {"question": "Which German geographer introduced the systematic approach?", "chapter": 1, "pages": [6]},
+  {"question": "What are the three kinds of questions geography deals with?", "chapter": 1, "pages": [4]},
+  {"question": "How are soils formed and what do they depend on?", "chapter": 1, "pages": [9]},
+
+  {"question": "Who showed that the universe is expanding?", "chapter": 2, "pages": [2]},
+  {"question": "How many years ago did the Big Bang happen?", "chapter": 2, "pages": [3]},
+  {"question": "What do we call the release of gases from the earth's interior?", "chapter": 2, "pages": [4]},
+  {"question": "When did life start on earth?", "chapter": 2, "pages": [5]},
+
+  {"question": "Which earthquake waves cannot pass through liquids?", "chapter": 3, "pages": [3]},
+  {"question": "What scale measures the magnitude of an earthquake?", "chapter": 3, "pages": [4]},
+  {"question": "Between which angles from the epicentre is the shadow zone?", "chapter": 3, "pages": [3]},
+  {"question": "How thick is the crust under the oceans?", "chapter": 3, "pages": [5]},
+  {"question": "What is a dyke?", "chapter": 3, "pages": [8]},
+  {"question": "How deep has the Kola drill reached?", "chapter": 3, "pages": [1]},
+
+  {"question": "Who proposed the continental drift theory?", "chapter": 4, "pages": [1]},
+  {"question": "Who proposed sea floor spreading?", "chapter": 4, "pages": [4]},
+  {"question": "What are the three types of plate boundaries?", "chapter": 4, "pages": [7]},
+  {"question": "Which fossil reptile is found in both South Africa and Brazil?", "chapter": 4, "pages": [2]},
+  {"question": "When did India collide with Asia?", "chapter": 4, "pages": [8]},
+  {"question": "Which ridge has the fastest rate of plate movement?", "chapter": 4, "pages": [7]},
+
+  {"question": "What are the major approaches to study geography?", "chapter": 1, "pages": [6]},
+  {"question": "What are the branches of geography based on the systematic approach?", "chapter": 1, "pages": [6, 7, 8]},
+  {"question": "What is the difference between physical geography and human geography?", "chapter": 1, "pages": [6, 7]},
+  {"question": "Explain the formation of planets.", "chapter": 2, "pages": [3, 4]},
+  {"question": "Explain the evolution of the atmosphere and hydrosphere.", "chapter": 2, "pages": [4, 5]},
+  {"question": "How old are the oceans?", "chapter": 2, "pages": [5]},
+  {"question": "Describe the structure of the earth.", "chapter": 3, "pages": [5, 6]},
+  {"question": "What is a caldera?", "chapter": 3, "pages": [7]},
+  {"question": "What is plate tectonics?", "chapter": 4, "pages": [5, 6]},
+  {"question": "What are the major plates?", "chapter": 4, "pages": [6]}
+]
