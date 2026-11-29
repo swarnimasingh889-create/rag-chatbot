@@ -10,6 +10,7 @@ EMBED_MODEL = "all-MiniLM-L6-v2"
 DB_PATH = "chroma_db"
 COLLECTION = "ncert_geography"
 TOP_K = 4
+MAX_DISTANCE = 1.3   # a first guess; tune it using the distances you see
 
 # printed textbook page = PDF page + offset (add a line for each new chapter)
 PAGE_OFFSET = {
@@ -25,7 +26,8 @@ Answer the student's question using ONLY the numbered context passages provided.
 Rules:
 - If the passages do not contain the answer, reply exactly: "I couldn't find this in the provided chapters." Do not use outside knowledge.
 - Cite the passages you used with their numbers in square brackets, like [1] or [2][3].
-- Write clearly and simply, as if helping a student revise for an exam.
+- Write clearly and simply, as if helping a student revise for an exam
+- Do not add explanations, reasons or facts that are not stated in the passages..
 - Passages may contain stray figure captions or headings. Ignore them."""
 
 embedder = SentenceTransformer(EMBED_MODEL)
@@ -59,6 +61,8 @@ def build_context(hits):
 
 def answer(question):
     hits = retrieve(question)
+    if hits[0]["distance"] > MAX_DISTANCE:
+        return "I couldn't find this in the provided chapters.", hits
     user_msg = f"Context passages:\n\n{build_context(hits)}\n\nQuestion: {question}"
     reply = llm.chat.completions.create(
         model=LLM_MODEL,
