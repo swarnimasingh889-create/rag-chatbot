@@ -18,6 +18,10 @@ PAGE_OFFSET = {
     "geography 11 (2nd chapter).pdf": 11,
     "geography 11 (3rd chapter).pdf": 17,
     "geography 11 (4th chapter).pdf": 26,
+    "geography 11 (5th chapter).pdf": 35,
+    "geography 11 (6th chapter).pdf": 46,
+    "geography 11 (7th chapter).pdf": 62,
+    "geography 11 (8th chapter).pdf": 66,
 }
 
 SYSTEM_PROMPT = """You are a study assistant for NCERT Class 11 Geography.

@@ -32,5 +32,21 @@
   {"question": "Describe the structure of the earth.", "chapter": 3, "pages": [5, 6]},
   {"question": "What is a caldera?", "chapter": 3, "pages": [7]},
   {"question": "What is plate tectonics?", "chapter": 4, "pages": [5, 6]},
-  {"question": "What are the major plates?", "chapter": 4, "pages": [6]}
+  {"question": "What are the major plates?", "chapter": 4, "pages": [6]},
+
+  {"question": "What is weathering?", "chapter": 5, "pages": [3]},
+  {"question": "What is significance of weathering?", "chapter": 5, "pages": [6]},
+  {"question": "What are landslides?", "chapter": 5, "pages": [7,8]},
+  {"question": "What are soil forming factors?", "chapter": 5, "pages": [9,10]},
+
+  {"question": "What are erosional landforms?", "chapter": 6, "pages": [2,3]},
+  {"question": "Tell me about Bars, Barriers and Spits.", "chapter": 6, "pages": [12,13]},
+  {"question": "Give me example of depostional landforms of running water.", "chapter": 6, "pages": [3,4,5,6]},
+
+  {"question": "What is compostion of atmosphere?", "chapter": 7, "pages": [2,3]},
+  {"question": "Explain the structure of atmosphere.", "chapter": 7, "pages": [3,4]},
+
+  {"question": "What is solar radiation?", "chapter": 8, "pages": [1]},
+  {"question": "Explain the heat budget of planet earth.", "chapter": 8, "pages": [3,4]},
+  {"question": "What is inversion of temperature?", "chapter": 8, "pages": [7]}
 ]

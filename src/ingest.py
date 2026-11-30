@@ -9,8 +9,11 @@ HEADERS = (
     "DISTRIBUTION OF OCEANS AND CONTINENTS"
 )
 
+# a running header sits alone on the first line of a page: "TITLE IN CAPITALS 49"
+HEADER_LINE = re.compile(r"^[ \t]*[A-Z][A-Z ,&'\-]{4,}?[ \t]*\d{1,3}[ \t]*(?:\n|$)")
 
 def clean(text):
+    text = HEADER_LINE.sub("", text, count=1)
     text = re.sub(r"Reprint 20\d\d-\d\d", "", text)
     text = re.sub(r"(?m)^([A-Z])\n([a-z])", r"\1\2", text)           # "W\nhat" -> "What"
     text = re.sub(r"[\uf000-\uf8ff\u2022\u25cf]", " ", text)          # bullet glyphs

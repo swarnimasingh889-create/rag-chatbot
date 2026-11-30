@@ -10,7 +10,6 @@ OUT_OF_SCOPE = [
     "Who won the 2011 cricket world cup?",
     "How do I bake a chocolate cake?",
     "What causes the monsoon in India?",
-    "What are the layers of the atmosphere?",
     "What is the Coriolis force?",
     "How are ocean currents formed?",
     "What is a metamorphic rock?",

@@ -12,6 +12,10 @@ CH = {
     2: "geography 11 (2nd chapter).pdf",
     3: "geography 11 (3rd chapter).pdf",
     4: "geography 11 (4th chapter).pdf",
+    5: "geography 11 (5th chapter).pdf",
+    6: "geography 11 (6th chapter).pdf",
+    7: "geography 11 (7th chapter).pdf",
+    8: "geography 11 (8th chapter).pdf",
 }
 
 with open("eval/questions.json", encoding="utf-8") as f:
