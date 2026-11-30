@@ -17,6 +17,9 @@ OUT_OF_SCOPE = [
     "What are the main types of soil in India?",
     "What is a tropical cyclone?",
     "What are the types of rainfall?",
+    "What is the structure of moon?",
+    "What is square?",
+    "What is population?",
 ]
 
 with open("eval/questions.json", encoding="utf-8") as f:

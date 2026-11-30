@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Geography Assistant</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  textarea { width: 100%; box-sizing: border-box; padding: .6rem; font: inherit; }
+  button { padding: .6rem 1.2rem; font: inherit; cursor: pointer; margin-top: .5rem; }
+  #answer { white-space: pre-wrap; margin-top: 1.2rem; }
+  details { margin: .5rem 0; }
+  .meta { color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>NCERT Geography Assistant</h1>
+<p class="meta">Answers come only from Class 11 Fundamentals of Physical Geography, chapters 1 to 4.</p>
+<textarea id="q" rows="3" placeholder="Ask a question, e.g. What is the Richter scale?"></textarea>
+<button id="go">Ask</button>
+<div id="answer"></div>
+<div id="sources"></div>
+
+<script>
+const q = document.getElementById("q"), go = document.getElementById("go");
+const ans = document.getElementById("answer"), src = document.getElementById("sources");
+
+async function ask() {
+  const question = q.value.trim();
+  if (!question) return;
+  go.disabled = true;
+  ans.textContent = "Thinking...";
+  src.replaceChildren();
+  try {
+    const r = await fetch("/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+    });
+    if (!r.ok) throw new Error("Server error " + r.status);
+    const data = await r.json();
+    ans.textContent = data.answer;
+    data.sources.forEach(s => {
+      const d = document.createElement("details");
+      const sm = document.createElement("summary");
+      sm.textContent = `[${s.n}] ${s.source}`;
+      const p = document.createElement("p");
+      p.textContent = s.text;
+      d.append(sm, p);
+      src.append(d);
+    });
+  } catch (e) {
+    ans.textContent = "Something went wrong: " + e.message;
+  }
+  go.disabled = false;
+}
+go.addEventListener("click", ask);
+</script>
+</body>
+</html>
