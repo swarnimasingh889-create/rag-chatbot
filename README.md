@@ -3,10 +3,12 @@
 A retrieval-augmented question-answering app for NCERT Class 11 *Fundamentals of Physical Geography*. It answers only from the textbook, cites the page it used, and refuses questions the book does not cover.
 
 <p align="center">
-  <img src="docs/screenshot-answer.png" alt="Answer with page citations" width="48%">
-  <img src="docs/screenshot-refusal.png" alt="Refusal of an out-of-scope question" width="48%">
+  <img src="docs/screenshot-answer.png" alt="Answer with page citations" width="85%">
 </p>
-<p align="center"><em>Left: a cited answer. Right: an out-of-scope question is refused.</em></p>
+<p align="center">
+  <img src="docs/screenshot-refusal.png" alt="Refusal of an out-of-scope question" width="85%">
+</p>
+<p align="center"><em>Top: a cited answer. Bottom: an out-of-scope question is refused.</em></p>
 
 ## How it works
 
@@ -15,7 +17,8 @@ A retrieval-augmented question-answering app for NCERT Class 11 *Fundamentals of
 3. **Retrieve:** embed the question and fetch the 4 nearest chunks. If even the best match is far away, return "not found" without calling the LLM.
 4. **Generate:** send the chunks to `openai/gpt-oss-120b` (via Groq) with a prompt that restricts the answer to the passages and requires `[n]` citations.
 5. **Serve:** FastAPI backend with a single-page web UI that shows the answer and the retrieved passages.
-6. **Stack:** Python 3.12, sentence-transformers, ChromaDB, Groq (`openai/gpt-oss-120b`), FastAPI, vanilla JS front end.
+
+ **Stack:** Python 3.12, sentence-transformers, ChromaDB, Groq (`openai/gpt-oss-120b`), FastAPI, vanilla JS front end.
 
 ## Results
 
