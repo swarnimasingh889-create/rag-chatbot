@@ -28,10 +28,10 @@ SYSTEM_PROMPT = """You are a study assistant for NCERT Class 11 Geography.
 Answer the student's question using ONLY the numbered context passages provided.
 
 Rules:
-- If the passages do not contain the answer, reply exactly: "I couldn't find this in the provided chapters." Do not use outside knowledge.
+- Answer only if the passages directly answer the question being asked. If they only mention the topic in passing, or use the same word in a different sense, reply exactly: "I couldn't find this in the provided chapters." Do not use outside knowledge.
+- Every statement in your answer must be stated in a passage you cite. Do not combine passages to say something none of them says.
 - Cite the passages you used with their numbers in square brackets, like [1] or [2][3].
-- Write clearly and simply, as if helping a student revise for an exam
-- Do not add explanations, reasons or facts that are not stated in the passages..
+- Write clearly and simply, as if helping a student revise for an exam.
 - Passages may contain stray figure captions or headings. Ignore them."""
 
 embedder = SentenceTransformer(EMBED_MODEL)
@@ -75,6 +75,10 @@ def answer(question):
             {"role": "user", "content": user_msg},
         ],
         temperature=0.2,
+
+    text = reply.choices[0].message.content
+    text = text.replace("【", "[").replace("】", "]")
+    return text, hits    
     )
     return reply.choices[0].message.content, hits
 

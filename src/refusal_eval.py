@@ -19,10 +19,22 @@ OUT_OF_SCOPE = [
     "What is the structure of moon?",
     "What is square?",
     "What is population?",
+    "What causes tides?",
+    "What is El Niño?",
+    "What are the types of clouds?",
+    "How is the Ganga river system formed?",
 ]
 
 with open("eval/questions.json", encoding="utf-8") as f:
-    IN_SCOPE = [q["question"] for q in json.load(f)][::3]   # every 3rd question = 10
+    IN_SCOPE = [q["question"] for q in json.load(f)][::3] # every 3rd question = 10
+    IN_SCOPE += [
+
+
+        "Why do plates move?",
+        "What causes earthquakes?",
+        "What is exfoliation?",
+        "What is a glacier?",
+]
 
 
 def run(questions, expect_refusal):

@@ -34,12 +34,12 @@
   {"question": "What is plate tectonics?", "chapter": 4, "pages": [5, 6]},
   {"question": "What are the major plates?", "chapter": 4, "pages": [6]},
 
-  {"question": "What is weathering?", "chapter": 5, "pages": [3]},
+  {"question": "What is weathering?", "chapter": 5, "pages": [5]},
   {"question": "What is significance of weathering?", "chapter": 5, "pages": [6]},
   {"question": "What are landslides?", "chapter": 5, "pages": [7,8]},
   {"question": "What are soil forming factors?", "chapter": 5, "pages": [9,10]},
 
-  {"question": "What are erosional landforms?", "chapter": 6, "pages": [2,3]},
+  {"question": "What are erosional landforms?", "chapter": 6, "pages": [1]},
   {"question": "Tell me about Bars, Barriers and Spits.", "chapter": 6, "pages": [12,13]},
   {"question": "Give me example of depostional landforms of running water.", "chapter": 6, "pages": [3,4,5,6]},
 
