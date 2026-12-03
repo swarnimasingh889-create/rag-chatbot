@@ -22,7 +22,7 @@ OUT_OF_SCOPE = [
     "What causes tides?",
     "What is El Niño?",
     "What are the types of clouds?",
-    "How is the Ganga river system formed?",
+   
 ]
 
 with open("eval/questions.json", encoding="utf-8") as f:
@@ -34,6 +34,7 @@ with open("eval/questions.json", encoding="utf-8") as f:
         "What causes earthquakes?",
         "What is exfoliation?",
         "What is a glacier?",
+         "How is the Ganga river system formed?",
 ]
 
 

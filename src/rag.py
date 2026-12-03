@@ -75,12 +75,12 @@ def answer(question):
             {"role": "user", "content": user_msg},
         ],
         temperature=0.2,
-
+    )
     text = reply.choices[0].message.content
     text = text.replace("【", "[").replace("】", "]")
     return text, hits    
-    )
-    return reply.choices[0].message.content, hits
+    
+    
 
 
 if __name__ == "__main__":
