@@ -3,11 +3,7 @@
 A retrieval-augmented question-answering app for NCERT Class 11 *Fundamentals of Physical Geography*. It answers only from the textbook, cites the page it used, and refuses questions the book does not cover.
 
 
-<p align="center">
-  <img src="docs/screenshot-answer.png" alt="Answer with page citations" width="85%">
-</p>
-<p align="center">
-<p align="center"><em>Top: a cited answer. Bottom: an out-of-scope question is refused.</em></p>
+![Demo: a cited answer and a refusal](docs/demo.gif)
 
 ## How it works
 
