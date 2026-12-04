@@ -17,24 +17,27 @@ A retrieval-augmented question-answering app for NCERT Class 11 *Fundamentals of
 
 ## Results
 
-Evaluated on a small hand-built set. Treat these as indicative, not as a benchmark.
+Evaluated on small hand-built sets, so treat these as indicative.
 
 | Test | Result |
 |---|---|
-| Retrieval, correct page in top 1 / 3 / 5 (30 questions) | 83% / 90% / 97% |
-| Retrieval, mean reciprocal rank | 0.88 |
-| Refuses out-of-scope questions (15 questions) | 15 / 15 |
-| Answers in-scope questions (10 questions) | 10 / 10 |
-
+| Retrieval over 8 chapters (42 questions): correct page in top 1 / 3 / 5 | 81% / 90% / 98% |
+| Retrieval, mean reciprocal rank | 0.87 |
+| Refuses out-of-scope questions (17 questions, 3 runs) | 16 to 17 / 17 |
+| Answers in-scope questions (19 questions, 3 runs) | 19 / 19 |
 Run them yourself: `python src/evaluate.py` and `python src/refusal_eval.py`.
 
 ## Known limitations
 
 - The PDFs have sidebars and figure captions, so some chunks contain interrupted sentences or stray text.
-- The test sets are small, and most in-scope questions were written from the text, so they are easier than real student questions.
+- Test sets are small and hand-labelled. Two retrieval labels and one refusal label were corrected after inspecting the system's output, and the answer prompt was tightened after a failure, so scores may be slightly optimistic.
 - Retrieval is scored at page level, which is lenient: the right page does not guarantee the right passage.
-- The distance cut-off cannot separate "geography but not in these chapters" from valid questions. The prompt handles those cases.
-- Single-turn only, with no conversation memory.
+- The model can mistake a different sense of a word for the topic asked (for example "currents" in the mantle versus ocean currents). Prompt rules reduce this but do not remove it, so check claims against the cited passage.
+- Answers that combine several chapters (such as "describe the structure of the earth") are the weakest case for retrieval.
+- Single-turn only, covering chapters 1 to 8 only.
+- No hosted demo: NCERT textbooks are copyrighted and may not be republished, so the PDFs are not in this repo and the app runs locally.
+- Results vary slightly between runs because the LLM is sampled; the stricter answer prompt occasionally refuses questions whose answer is spread over several passages.
+- One out-of-scope question ("How are ocean currents formed?") was wrongly answered in one of three runs, using a passage about convection currents in the mantle. Prompt rules reduce but do not eliminate this; a verification step is the planned fix.
 
 ## Run it locally
 

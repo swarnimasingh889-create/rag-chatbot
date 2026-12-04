@@ -74,7 +74,7 @@ def answer(question):
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": user_msg},
         ],
-        temperature=0.2,
+        temperature=0,
     )
     text = reply.choices[0].message.content
     text = text.replace("【", "[").replace("】", "]")
